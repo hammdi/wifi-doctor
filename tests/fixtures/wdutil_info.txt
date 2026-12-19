@@ -1,0 +1,33 @@
+————————————————————————————————————————————————————————————————————
+NETWORK
+————————————————————————————————————————————————————————————————————
+    Primary IPv4         : en0 (Wi-Fi / 0000-0000)
+                         : 192.168.100.21
+    Primary IPv6         : None
+    DNS Addresses        : 192.168.100.1
+————————————————————————————————————————————————————————————————————
+WIFI
+————————————————————————————————————————————————————————————————————
+    MAC Address          : 6a:00:00:00:00:19 (hw=ac:00:00:00:00:36)
+    Interface Name       : en0
+    Power                : On [On]
+    Op Mode              : STA
+    SSID                 : Net2-5G
+    BSSID                : 3c:00:00:aa:bb:02
+    RSSI                 : -57 dBm
+    CCA                  : 31 %
+    Noise                : -93 dBm
+    Tx Rate              : 400.0 Mbps
+    Security             : WPA2 Personal
+    PHY Mode             : 11ac
+    MCS Index            : 9
+    Guard Interval       : 800
+    NSS                  : 2
+    Channel              : 5g36/80
+    Country Code         : US
+    Scan Cache Count     : 15
+    IPv4 Config Method   : DHCP
+————————————————————————————————————————————————————————————————————
+BLUETOOTH
+————————————————————————————————————————————————————————————————————
+    Power                : On

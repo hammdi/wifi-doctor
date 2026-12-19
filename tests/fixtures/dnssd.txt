@@ -1,0 +1,8 @@
+Browsing for _services._dns-sd._udp.local.
+DATE: ---Wed 16 Dec 2026---
+13:37:37.141  ...STARTING...
+Timestamp     A/R    Flags  if Domain               Service Type         Instance Name
+13:37:37.141  Add        3   1 .                    _tcp.local.          _smb
+13:37:37.141  Add        3  14 .                    _tcp.local.          _airplay
+13:37:37.141  Add        3  14 .                    _tcp.local.          _smb
+13:37:37.141  Add        2  14 .                    _udp.local.          _sleep-proxy

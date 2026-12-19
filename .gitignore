@@ -1,0 +1,46 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Private measurements: never publish
+data/
+reports/
+*.sqlite3*
+*.sqlite
+*.db
+*.log
+*.pcap
+*.pcapng
+*.cap
+wdutil-captures/
+.salt
+
+# Documents made from a real network
+docs/screenshots/
+docs/assistant-demo/
+docs/cca-import-demo.txt
+docs/OPTIMIZATION_CATALOGUE.md
+docs/RECOVERY_REPORT.md
+docs/TEST_REPORT-v0.2.md
+
+# Secrets and personal settings
+.env
+.env.*
+*.pem
+*.key
+*.p12
+.streamlit/secrets.toml
+.cursor/
+.vscode/
+.idea/
+.DS_Store

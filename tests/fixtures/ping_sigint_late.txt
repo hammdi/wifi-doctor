@@ -1,0 +1,11 @@
+PING 1.1.1.1 (1.1.1.1): 56 data bytes
+64 bytes from 1.1.1.1: icmp_seq=0 ttl=56 time=20.0 ms
+Request timeout for icmp_seq 1
+Request timeout for icmp_seq 2
+64 bytes from 1.1.1.1: icmp_seq=1 ttl=56 time=350.0 ms
+64 bytes from 1.1.1.1: icmp_seq=2 ttl=56 time=300.0 ms
+64 bytes from 1.1.1.1: icmp_seq=3 ttl=56 time=250.0 ms
+
+--- 1.1.1.1 ping statistics ---
+5 packets transmitted, 4 packets received, 20.0% packet loss
+round-trip min/avg/max/stddev = 20.000/230.000/350.000/127.475 ms

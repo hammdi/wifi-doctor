@@ -1,0 +1,61 @@
+————————————————————————————————————————————————————————————————————
+NETWORK
+————————————————————————————————————————————————————————————————————
+    Primary IPv4         : en0 (Wi-Fi / 00000000-0000-0000-0000-000000000000)
+                         : 192.0.2.10
+    Primary IPv6         : None
+    DNS Addresses        : 192.0.2.1
+    Apple                : Reachable
+————————————————————————————————————————————————————————————————————
+WIFI
+————————————————————————————————————————————————————————————————————
+    MAC Address          : 02:00:00:00:00:01 (hw=02:00:00:00:00:02)
+    Interface Name       : en0
+    Power                : On [On]
+    Op Mode              : STA
+    SSID                 : <redacted>
+    BSSID                : <redacted>
+    RSSI                 : -56 dBm
+    CCA                  : 18 %
+    Noise                : -93 dBm
+    Tx Rate              : 650.0 Mbps
+    Security             : WPA2 Personal
+    PHY Mode             : 11ac
+    MCS Index            : 7
+    Guard Interval       : 800
+    NSS                  : 2
+    Channel              : 5g36/80
+    Country Code         : US
+    Scan Cache Count     : 23
+    NetworkServiceID     : 00000000-0000-0000-0000-000000000000
+    IPv4 Config Method   : DHCP
+    IPv4 Address         : 192.0.2.10
+    IPv4 Router          : 192.0.2.1
+    IPv6 Config Method   : Automatic
+    DNS                  : 192.0.2.1
+    BTC Mode             : Off
+    Desense              : Off
+    Sniffer Supported    : YES
+    Supports 6e          : YES
+    Supported Channels   : 2g1/20,2g6/20,5g36/80,6g5/160
+————————————————————————————————————————————————————————————————————
+BLUETOOTH
+————————————————————————————————————————————————————————————————————
+    Power                : On
+    Address              : 02:00:00:00:00:03
+    Devices              : 2 (paired=2 cloud=0 connected=1)
+
+————————————————————————————————————————————————————————————————————
+AWDL
+————————————————————————————————————————————————————————————————————
+    MAC Address            : 02:00:00:00:00:04 (hw=<redacted>)
+    AirDrop Disc Mode      : Contacts Only
+    Interface Name         : awdl0
+    Power                  : On [On]
+    Channel Sequence       : 149++ 149++
+    Op Mode                : STA
+————————————————————————————————————————————————————————————————————
+POWER
+————————————————————————————————————————————————————————————————————
+    Power Source         : AC Power
+    Battery Warning Level: None

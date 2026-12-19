@@ -1,0 +1,60 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wifi-doctor"
+version = "0.3.0"
+description = "Local, read-only macOS Wi-Fi and Internet diagnostic tool"
+requires-python = ">=3.11"
+dependencies = [
+    "streamlit>=1.40",
+    "pandas>=2.2",
+    "plotly>=5.24",
+    "reportlab>=4.2",
+    "matplotlib>=3.9",
+    "arabic-reshaper>=3.0",
+    "python-bidi>=0.6",
+    "watchdog>=6",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "pypdf>=5", "ruff>=0.15", "mypy>=2.0"]
+
+[project.scripts]
+wifi-doctor = "wifi_doctor.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["wifi_doctor*"]
+
+[tool.setuptools.package-data]
+"wifi_doctor.dashboard" = ["assets/*.svg"]
+"wifi_doctor.i18n" = ["locales/*/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+    "live: touches the real network and macOS tools (run with: pytest -m live)",
+]
+addopts = "-m 'not live'"
+
+[tool.ruff]
+extend-exclude = ["reports", "data"]
+line-length = 120
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "B", "I"]
+# E501: long user-facing strings; B905: zip() over equal-length sequences built together;
+# B023: per-iteration helper lambdas that are called inside the same iteration
+ignore = ["E501", "I001", "B905", "B023"]
+
+[tool.ruff.lint.per-file-ignores]
+# pytest fixtures imported from a shared conftest are "redefined" as test parameters
+"tests/**" = ["F811", "E402"]
+
+[tool.mypy]
+python_version = "3.11"
+ignore_missing_imports = true
+check_untyped_defs = false
+warn_unused_ignores = false
